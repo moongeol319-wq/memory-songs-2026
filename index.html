@@ -62,7 +62,7 @@ function renderSeats(n){
   $("soldoutBanner").hidden=!sold;
   $("capacityLabel").hidden=sold;
   $("ticketLabel").textContent=sold?"전석 매진":"선착순 온라인 예매";
-  $("remainingLabel").textContent=n===null?"잔여 좌석 조회 오류":sold?"전석 매진 (0 / 363석)":`${n} / 363석`;
+  $("remainingLabel").textContent=n===null?"잔여 좌석 조회 오류":sold?"전석 매진 (0 / 399석)":`${n} / 399석`;
   $("remainingLabel").classList.toggle("soldout-count",sold);
   $("mainBook").disabled=n===null||sold;
   $("mainBook").textContent=sold?"예매 마감":"예매하기";
